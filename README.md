@@ -22,6 +22,14 @@ Vor dem Aufbau des echten FISI-Vaults wurden die drei Werkzeuge in getrennten Te
 - technische Kontrolle der Schreibberechtigungen
 - Qualität der erstellten Dokumentation
 
+## Abgrenzung des Testumfangs
+
+Die ChatGPT-Desktop-App wurde nicht in den Vergleich aufgenommen. Der Testumfang war vorab auf Claude Code, Cowork in Claude Desktop und OpenAI Codex CLI festgelegt.
+
+Bei der Planung ging ich zunächst davon aus, dass keine offizielle ChatGPT-Desktop-App für Linux verfügbar sei. Diese Annahme war zum Zeitpunkt der abschließenden Dokumentation nicht mehr aktuell: OpenAI bietet inzwischen eine Linux-Version als Vorschau für ausgewählte Distributionen an.
+
+Da die Anwendung nicht unter denselben vorbereiteten Bedingungen getestet wurde, enthält dieser Vergleich keine Bewertung der ChatGPT-Desktop-App.
+
 ## Getestete Werkzeuge
 
 - Claude Code
